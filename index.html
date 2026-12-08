@@ -196,12 +196,12 @@
       outlineGap: 22,
       fillGap: 30,
 
-      // Animasi pembentukan hati
-      framesPerStep: 0.5,
-      fillDelayOffset: 10,
-      centerDelay: 40,
-      fadeSpeedMin: 25,
-      fadeSpeedRand: 10,
+// Animasi pembentukan hati
+framesPerStep: 1.2,
+fillDelayOffset: 30,
+centerDelay: 100,
+fadeSpeedMin: 10,
+fadeSpeedRand: 5,
 
       // Ukuran hati mengikuti ukuran layar
       heartScale: 20,
@@ -460,7 +460,7 @@
         }
 
         const files = await response.json();
-        const imageExtensions = /\\.(jpe?g|png|webp|gif|bmp|avif)$/i;
+        const imageExtensions = /\.(jpe?g|png|webp|gif|bmp|avif)$/i;
 
         if (!Array.isArray(files)) {
           throw new Error("Isi folder photos bukan daftar file.");
@@ -702,8 +702,6 @@
         particle.update();
         particle.draw();
       }
-
-      drawCenterText();
     }
 
     // =========================================================
